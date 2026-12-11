@@ -168,6 +168,6 @@ The CSV reports are generated locally and excluded from GitHub to keep the repos
 - The source Excel workbook is not included in this repository.
 
 ## Author
-Shaik Sameena Sulthana
-GitHub: @Shaiksameenasulthana
+Shaik Sameena Sulthana.
+GitHub: @Shaiksameenasulthana.
 **Python | Pandas | Data Analysis**
